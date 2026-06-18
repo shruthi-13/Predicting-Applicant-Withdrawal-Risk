@@ -1,82 +1,63 @@
-# Predicting Applicant Withdrawal Risk – TFA Case (R)
+# Predicting Applicant Withdrawal Risk — Teach for America
 
-## Table of Contents
-- [Project Overview](#project-overview)
-- [Objective](#objective)
-- [Techniques & Methods](#techniques--methods)
-- [Repository Structure](#repository-structure)
-- [Tools & Libraries](#tools--libraries)
-- [Key Outcomes](#key-outcomes)
-- [Usage](#usage)
-- [License](#license)
+**Tools:** R · C5.0 Decision Trees · NLP · Up-sampling · Machine Learning  
+**Domain:** Education Analytics · Admissions Strategy  
+**Date:** November – December 2025
 
 ---
 
-## Project Overview
-This project focuses on predicting applicant withdrawal risk in the TFA admissions process using R. The goal is to analyze factors influencing withdrawal and build machine learning models that support proactive admissions strategies.
+## Business Problem
+
+Teach for America's admissions process involves tens of thousands of applicants. A meaningful percentage withdraw before completing the process, wasting recruiter time and reducing cohort quality. The goal: build a predictive model to flag at-risk applicants early so admissions teams can intervene with targeted outreach.
 
 ---
 
-## Objective
-- Identify applicants likely to withdraw early from the admissions pipeline.
-- Enable better resource planning and improve engagement with candidates.
-- Provide insights for data-driven admissions strategies.
+## Dataset
+
+- **74,000+ applicant records** across multiple admissions cycles
+- **1,500+ candidate essay/written submissions** processed via NLP
+- Features: demographic data, application stage, timing patterns, sentiment signals
 
 ---
 
-## Techniques & Methods
-- Exploratory Data Analysis (EDA)
-- Handling imbalanced datasets using:
-  - **Downsampling**
-  - **Upsampling**
-- Building and evaluating multiple classification models in R
-- Performance evaluation using:
-  - Confusion matrices
-  - Accuracy
-  - Sensitivity
-  - Specificity
+## What I Built
+
+### Predictive Model
+- Benchmarked **10+ machine learning algorithms** in R
+- Selected **C5.0 Decision Tree** as best-performing model based on interpretability + accuracy
+- Applied **up-sampling** to handle class imbalance (withdrawals are minority class)
+
+### NLP Feature Engineering
+- Extracted **sentiment features** from 1,500+ written candidate submissions
+- Quantified intent signals (commitment language, ambiguity markers) that traditional admissions metrics missed
+- Merged NLP features with structured applicant data for a unified feature set
 
 ---
 
-## Repository Structure
-```
-TFA-Withdrawal-Risk/
-│
-├── R-Scripts/                    # Folder containing R scripts
-│   ├── upsampling.R              # Implements upsampling and model training
-│   └── downsampling.R            # Implements downsampling and performance comparison
-│
-├── Reports/                      # Folder containing reports and outputs
-│   └── TFA-Predictive_Analytics_R.pdf  # Final report summarizing analysis & results
-│
-└── README.md                     # Project documentation
-```
+## Results
+
+| Metric | Value |
+|---|---|
+| Model | C5.0 Decision Tree |
+| Dataset Size | 74,000+ applicants |
+| Algorithms Benchmarked | 10+ |
+| NLP Submissions Processed | 1,500+ |
+| Class Imbalance Handling | Up-sampling |
 
 ---
 
-## Tools & Libraries
-- **R Packages:** caret, C50, e1071, kernlab, class, nnet, NeuralNetTools
+## Business Impact
+
+- Enables **early identification** of at-risk applicants before they withdraw
+- Supports **targeted recruiter interventions** — focus outreach where it matters most
+- NLP sentiment features capture signals traditional metrics (GPA, stage completion) miss entirely
+- Model outputs are interpretable via decision tree rules — actionable for non-technical admissions staff
 
 ---
 
-## Key Outcomes
-- Compared downsampling and upsampling techniques for imbalanced datasets.
-- Identified the best-performing model to predict applicant withdrawal risk.
-- Improved reliability of predictions for proactive admissions engagement.
+## Skills Demonstrated
 
----
-
-## Usage
-The original dataset used in this project is proprietary and cannot be shared publicly. 
-
-To replicate the analysis or run the R scripts:
-
-1. Prepare your own dataset with a similar structure (applicant features and withdrawal label).
-2. Place your dataset in the `R-Scripts/` folder.
-3. Open R or RStudio.
-4. Update the file path in the R scripts (`upsampling.R` or `downsampling.R`) to point to your dataset.
-5. Run the scripts to perform preprocessing, model training, and evaluation.
-
-Note: The scripts include handling of imbalanced datasets (upsampling and downsampling) and classification model evaluation.
-
-
+- Machine learning model selection and benchmarking in R
+- NLP feature engineering from unstructured text
+- Handling class imbalance with up-sampling techniques
+- Translating model outputs into recruiter-facing intervention strategies
